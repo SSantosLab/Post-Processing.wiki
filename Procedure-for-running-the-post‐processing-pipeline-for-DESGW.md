@@ -1,0 +1,25 @@
+- Connect to a des machine, preferably one that is fast (90, 91)
+- Navigate to `/data/des70.a/data/desgw/O4/{TriggerID}/Post-Processing` as desgw
+    - If it doesn’t exist in that directory, clone it from this repo
+- Make a copy of `postproc.ini`, name it `postproc_{season}.ini`
+- Edit `postproc_{season}.ini`, including
+    - `ligoid`
+    - `triggerid`
+    - `propid`
+        - DESGW, currently: `2024B-305328`
+        - GW-MMADS: `2023B-851374`
+    - `triggermjd`
+        - Get from slack message from the event
+    - `exposures_listfile`
+        - If this is not updated, will need to run a script. The exact one I am forgetting right now
+    - `bands`
+        - Comma separated, no spaces
+- Run `debass_pp` to set up your container
+- Run `source diffimg_setup.sh`
+- run `./update_forcephoto_links.sh &> outfile.out &`
+    - Put it to the background, but make sure it runs to completion by piping to an outfile
+- Now, run `python run_postproc_debud_DEBASS.py --season {seasonNumber} --outputdir {outDir} &> outfile.out &`
+    - ex. `python run_postproc_debud_DEBASS.py --season 1560 --outputdir ./myOutputDirectory &>postproc_test.out &`
+- most important directory after running the above is in `myOutputDirectory/output_{YYMMDD}/makedatafiles`
+    - Should have all the .dat files with the lightcurves under the `LightCurvesReal` directory
+    - Should also have 8 files with the format `makeDataFiles_real.stdout_{number from 1-8}`
