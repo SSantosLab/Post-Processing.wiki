@@ -11,7 +11,9 @@
     - `triggermjd`
         - Get from slack message from the event
     - `exposures_listfile`
-        - If this is not updated, will need to run a script. The exact one I am forgetting right now
+        - A text file of all the exposure numbers included in the event, each row containing a single exposure number.
+        - If this file doesn't exist yet, make it by combining all the `.../O4/{eventid}/exposures/{night}/{eventid}_exposures.list` files
+        - An example of this file can be found at `/data/des70.a/data/desgw/O4/S240422ed/S240422ed_exposures.list`
     - `bands`
         - Comma separated, no spaces
 - Run `debass_pp` to set up your container
