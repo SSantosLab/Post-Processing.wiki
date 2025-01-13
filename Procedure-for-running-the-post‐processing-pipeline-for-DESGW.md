@@ -19,8 +19,8 @@
 - Run `debass_pp` to set up your container
 - Run `source diffimg_setup.sh`
 - Run `./update_forcephoto_links.sh`
-- Now, run `python run_postproc_debud_DEBASS.py --season {seasonNumber} --outputdir {outDir} &> outfile.out &`
-    - ex. `python run_postproc_debud_DEBASS.py --season 1560 --outputdir ./myOutputDirectory &>postproc_test.out &`
+- Now, run `python run_postproc.py --season {seasonNumber} --outputdir {outDir} &> outfile.out &`
+    - ex. `python run_postproc.py --season 1560 --outputdir ./myOutputDirectory &>postproc_test.out &`
 - most important directory after running the above is in `myOutputDirectory/output_{YYMMDD}/makedatafiles`
     - Should have all the .dat files with the lightcurves under the `LightCurvesReal` directory
     - Should also have 8 files with the format `makeDataFiles_real.stdout_{number from 1-8}`
