@@ -16,7 +16,7 @@
     - `exposures_listfile`
         - A text file of all the exposure numbers included in the event, each row containing a single exposure number.
         - If this file doesn't exist yet, make it by combining all the `.../O4/{eventid}/exposures/{night}/{eventid}_exposures.list` files
-        - An example of this file can be found at `/data/des70.a/data/desgw/O4/S240422ed/S240422ed_exposures.list`
+        - An example of this file can be found at `/data/des70.a/data/desgw/O4/S240422ed/S240422ed.list`
     - `bands`
         - Comma separated, no spaces
 - It's a good idea to use the `screen` command to let postproc run while you do something else with your time. You can find a good introduction to `screen` <a href='https://linuxize.com/post/how-to-use-linux-screen/'>here</a>.
