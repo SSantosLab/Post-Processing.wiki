@@ -3,8 +3,8 @@
     - If it doesn’t exist in that directory, clone it from this repo
 - Make a copy of `postproc.ini`, name it `postproc_{season}.ini`
 - Edit `postproc_{season}.ini`, including
-    - `ligoid`
-    - `triggerid`
+    - `ligoid` - this is the S-number, or 'super' event
+    - `triggerid` - this is the G-number, or 'preferred' event
     - `propid`
         - Depends on the Proposal ID used during the event
         - DESGW, currently: `2025A-227091`
