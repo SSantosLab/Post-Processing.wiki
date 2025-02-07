@@ -6,16 +6,20 @@
     - `ligoid`
     - `triggerid`
     - `propid`
-        - DESGW, currently: `2024B-305328`
+        - Depends on the Proposal ID used during the event
+        - DESGW, currently: `2025A-227091`
         - GW-MMADS: `2023B-851374`
+        - Usually can be found in the `get_imgs_continual.py` file in the event directory
     - `triggermjd`
-        - Get from slack message from the event
+        - Get from `desgw-monitor` slack channel message for the event
+        - Also available as UTC time on the GraceDB superevent page. I use an <a href='https://heasarc.gsfc.nasa.gov/cgi-bin/Tools/xTime/xTime.pl'>online calculator</a> to go from UTC to MJD
     - `exposures_listfile`
         - A text file of all the exposure numbers included in the event, each row containing a single exposure number.
         - If this file doesn't exist yet, make it by combining all the `.../O4/{eventid}/exposures/{night}/{eventid}_exposures.list` files
         - An example of this file can be found at `/data/des70.a/data/desgw/O4/S240422ed/S240422ed_exposures.list`
     - `bands`
         - Comma separated, no spaces
+- It's a good idea to use the `screen` command to let postproc run while you do something else with your time. You can find a good introduction to `screen` <a href='https://linuxize.com/post/how-to-use-linux-screen/'>here</a>.
 - Run `debass_pp` to set up your container
 - Run `source diffimg_setup.sh`
 - Run `./update_forcephoto_links.sh`
