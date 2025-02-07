@@ -20,6 +20,7 @@
     - `bands`
         - Comma separated, no spaces
 - It's a good idea to use the `screen` command to let postproc run while you do something else with your time. You can find a good introduction to `screen` <a href='https://linuxize.com/post/how-to-use-linux-screen/'>here</a>.
+    - If you do use screen, you will need to run `source ~/.bashrc` and `source ~/.bash_profile` before anything else.
 - Run `debass_pp` to set up your container
 - Run `source diffimg_setup.sh`
 - Run `./update_forcephoto_links.sh`
