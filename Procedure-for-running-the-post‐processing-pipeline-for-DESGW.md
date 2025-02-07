@@ -3,8 +3,8 @@
     - If it doesn’t exist in that directory, clone it from this repo
 - Make a copy of `postproc.ini`, name it `postproc_{season}.ini`
 - Edit `postproc_{season}.ini`, including
-    - `ligoid` - this is the S-number, or 'super' event
-    - `triggerid` - this is the G-number, or 'preferred' event
+    - `ligoid` - the name of the event after it goes through the LIGO catalog processing - this is the S-number, or 'super' event
+    - `triggerid` - triggerid is the name it has on the first gcn - this is the same as the S-number
     - `propid`
         - Depends on the Proposal ID used during the event
         - DESGW, currently: `2025A-227091`
